@@ -51,3 +51,21 @@ Si el usuario pulsa I, se iniciara el juego.
 ![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen9.png)
 
 
+# SNAKE
+
+Si el jugador bate el récord aparecerá un mensaje de : FELICIDADES HAS BATIDO EL RECORD
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen4.png)
+
+# AHORCADO
+
+Si el jugador acierta la palabra aparecerá un mensaje de: ENHORABUENA,HAS GANADO.
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen10.png)
+
+Si el jugador pierda todas las oportunidades y no consigue adivinar la palabra aparecerá un mensaje de : HAS PERDIDO.
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen11.png)
+
+
+
