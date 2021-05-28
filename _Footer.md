@@ -34,9 +34,20 @@ Si el usuario pulsa R ,se mostraran las reglas del juego.
 
 ![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/image12.png)
 
-Si el usuario pulsa I , se iniciara el juego.
+Si el usuario pulsa I, se iniciara el juego.
 
 ![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen3.png)
 
+Si el usuario elige el ahorcado podrá seleccionar entre ver las reglas del juego e iniciar el juego.
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen5.png)
+
+Si el usuario pulsa R ,se mostraran las reglas del juego.
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen8.png)
+
+Si el usuario pulsa I, se iniciara el juego.
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen9.png)
 
 
