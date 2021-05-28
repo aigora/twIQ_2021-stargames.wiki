@@ -126,6 +126,8 @@ Sirve para que el juego reinicie los datos de la puntuación y de la longitud y 
 
 
 
+
+
  
 
 
