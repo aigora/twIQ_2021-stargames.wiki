@@ -123,27 +123,34 @@ Sirve para que el juego reinicie los datos de la puntuación y de la longitud y 
 <windows.h>: 
 
 
-Se utiliza para crear el mapa y el símbolo de la serpiente de la pared, la serpiente la manzana y el fondo del mapa.
-
 
 <stdlib.h>: 
 
-
 Se utiliza `rand` para que aparezca una nueva manzana cuando la serpiente se ha comido una.
-
 
 Se utiliza `free` para liberar el espacio.
 
-
 Se utiliza `exit` para terminar el programa.
 
-<time.h>:Se 
+<time.h>:
+
+Se utiliza para que la velocidad de la serpiente se modifique cuando come una manzana.
 
 <stdio.h>
 
-<string.h>
+Es el archivo de cabecera que contiene las definiciones de las constantes, las declaraciones de funciones de la biblioteca estándar del lenguaje de programación C para hacer operaciones, estándar, de entrada y salida, así como la definición de tipos necesarias para dichas operaciones.
+
+<string.h>:
+
+En el ahorcado se utiliza para saber si has acertado una o varias letras de la palabra,si has fallado o repetido una letra. También paradictaminar si has acertado la palabra o has perdido.
+
+En el snake se usa para la longitud de la serpiente.
 
 <conio.h>
+
+Se utiliza `gotoxy` para controlar el color del fondo y las coordenadas de la manzana.
+
+# LIBRERÍA TCS.H
 
 
 
