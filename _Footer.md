@@ -122,6 +122,7 @@ Sirve para que el juego reinicie los datos de la puntuación y de la longitud y 
 
 <windows.h>: 
 
+Sirve para situar el mapa en las coordenadas que se desee y el color de él.
 
 
 <stdlib.h>: 
@@ -151,6 +152,10 @@ En el snake se usa para la longitud de la serpiente.
 Se utiliza `gotoxy` para controlar el color del fondo y las coordenadas de la manzana.
 
 # LIBRERÍA TCS.H
+
+Utilizamos `#ifndef SQLISH_H` y `#define SQLISH_H` para iniciar la librería, guardando todas las funciones y librerías explicadas anteriormente.
+
+Es necesaria para que el programa funcione. 
 
 
 
