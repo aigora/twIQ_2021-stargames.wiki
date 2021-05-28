@@ -118,6 +118,33 @@ Guarda la puntuación y señala cuándo has superado el récord y lo cambia, tam
 
 Sirve para que el juego reinicie los datos de la puntuación y de la longitud y velocidad de la serpiente una vez terminado.
 
+# LIBRERÍAS UTILIZADAS
+
+<windows.h>: 
+
+
+Se utiliza para crear el mapa y el símbolo de la serpiente de la pared, la serpiente la manzana y el fondo del mapa.
+
+
+<stdlib.h>: 
+
+
+Se utiliza `rand` para que aparezca una nueva manzana cuando la serpiente se ha comido una.
+
+
+Se utiliza `free` para liberar el espacio.
+
+
+Se utiliza `exit` para terminar el programa.
+
+<time.h>:Se 
+
+<stdio.h>
+
+<string.h>
+
+<conio.h>
+
 
 
 
