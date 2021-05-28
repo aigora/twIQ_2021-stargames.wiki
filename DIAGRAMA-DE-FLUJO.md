@@ -1,1 +1,0 @@
-Este diagrama de flujo explica el funcionamiento del programa
