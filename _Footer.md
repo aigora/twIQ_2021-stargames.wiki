@@ -24,3 +24,11 @@ El menú dará la bienvenida al usuario y con ello elegirá su juego. El menú c
 
 ![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen1.png)
 
+> ELECCION DEL JUEGO
+
+Si el usuario elige el Snake podrá seleccionar entre ver las reglas del juego e iniciar el juego.
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen5.png)
+
+
+
