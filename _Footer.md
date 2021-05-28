@@ -68,4 +68,7 @@ Si el jugador pierda todas las oportunidades y no consigue adivinar la palabra a
 ![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen11.png)
 
 
+# FUNCIONAMIENTO DEL CÓDIGO
+
+
 
