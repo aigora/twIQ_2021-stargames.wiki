@@ -68,7 +68,7 @@ Si el jugador pierda todas las oportunidades y no consigue adivinar la palabra a
 ![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen11.png)
 
 
-# FUNCIONES DEL PROGRAMA
+# FUNCIONES DEL JUEGO SNAKE
 
 > `void gotoxy(int x, int y)`
 
@@ -87,6 +87,42 @@ Crea las zonas limitantes del mapa.
 Funciona de tal forma que aparezca otra manzana cuando la serpiente se ha comido una y señala la puntuación de una manzana.
 
 > `void Draw(char **snake, int len)`
+
+Define el color, coordenada y símbolo de la manzana y la cabeza y fila de la serpiente.
+
+> `char** Move(char **snake, char dirx, int *len)`
+
+Sirve para elegir la dirección de la serpiente, la longitud y velocidad de la serpiente.
+ 
+También modifica la puntuación.
+
+> `void init(char plate[N+2][N+2], char ***snake_x, int *len)`
+
+Define la longitud principal de la serpiente y que solo pueda moverse una coordenada.
+
+Crea el mapa adquiriéndole un símbolo a la pared. A demás, se le añade un símbolo al cuerpo de la serpiente.
+
+> `void Manual()`  
+
+Señala donde se indica la ayuda de cómo jugar y la puntuación adquirida en el momento.
+
+> `int File_in() `
+
+Crea un fichero que guarda la puntuación máxima o récord.
+
+> `int File_out() `
+
+Guarda la puntuación y señala cuándo has superado el récord y lo cambia, también señala que has perdido.
+
+> `void Free(char **snake, int len)`
+
+Sirve para que el juego reinicie los datos de la puntuación y de la longitud y velocidad de la serpiente una vez terminado.
+
+
+
+
+
+
 
 
 
