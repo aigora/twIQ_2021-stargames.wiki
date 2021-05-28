@@ -68,7 +68,30 @@ Si el jugador pierda todas las oportunidades y no consigue adivinar la palabra a
 ![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen11.png)
 
 
-# FUNCIONAMIENTO DEL CÓDIGO
+# FUNCIONES DEL PROGRAMA
+
+> `void gotoxy(int x, int y)`
+
+Esta funcion sirve para crear la zona del juego.
+
+> `void color(int b)`
+
+Se utiliza para señalar de distinto color el mapa.
+
+> `int Block(char head[2])`
+
+Crea las zonas limitantes del mapa.
+
+> `int Eat(char snake[2])`
+
+Funciona de tal forma que aparezca otra manzana cuando la serpiente se ha comido una y señala la puntuación de una manzana.
+
+> `void Draw(char **snake, int len)`
+
+
+
+ 
+
 
 
 
