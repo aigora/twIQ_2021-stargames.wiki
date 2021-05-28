@@ -13,3 +13,10 @@ Este diagrama representa el funcionamiento del programa
 
 # FUNCIONES DEL PROGRAMA
 >MENU
+El menú dará la bienvenida al usuario y con ello elegirá su juego. El menú constará de tres opciones:
+1.Si pulsa 1 -> Abrirá el Snake
+2.Si pulsa 2 -> Abrirá el Ahorcado.
+3.Si pulsa 3 -> El programa se despedirá finalizara
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/imagen1.png)
+
