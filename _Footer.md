@@ -2,7 +2,14 @@
 
 ![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/logo2.png)
 
-Este proyecto se basa en varios juegos que te haran pasar un buen rato,en este caso hemos seleccionado dos de los juegos mas míticos ,como son: el ahorcado y el snake.
-# OBJETIVOS
+Este proyecto se basa en varios juegos que te harán pasar un buen rato, en este caso hemos seleccionado dos de los juegos mas míticos ,como son: el ahorcado y el snake.
+#OBJETIVOS
 1. El principal objetivo de nuestro proyecto es que la gente disfrute jugando , para ello puedo seleccionar al juego que más le guste. Donde podrá competir solo o contra alguien.
 2. Otro objetivo a destacar es el aprendizaje y la competitividad que producen estos juegos.
+# DIAGRAMA DE FLUJO
+Este diagrama representa el funcionamiento del programa
+
+![](https://github.com/aigora/twIQ_2021-stargames/blob/master/images/Diagramadeflujo2.png)
+
+# FUNCIONES DEL PROGRAMA
+>MENU
